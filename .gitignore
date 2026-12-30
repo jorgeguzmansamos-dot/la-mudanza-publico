@@ -1,0 +1,10 @@
+*.keystore
+*.jks
+export_credentials.cfg
+.env
+*.gd
+*.tscn
+*.tres
+project.godot
+.DS_Store
+Thumbs.db
